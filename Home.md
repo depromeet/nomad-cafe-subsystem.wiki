@@ -3,7 +3,7 @@
 
 ### 전체 아키텍처
 
-![Architecture](images/architecture.png)
+![Architecture](https://github.com/depromeet/nomad-cafe-subsystem/blob/master/images/architecture.png)
 
 ### 사용자 Flow
 
